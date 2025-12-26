@@ -1,0 +1,28 @@
+﻿@model CatAdoptionProject.Models.Cat
+
+<h1>إضافة قطة جديدة</h1>
+
+<form asp-action="Create">
+    <div class="form-group mb-2">
+        <label>الاسم</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="form-group mb-2">
+        <label>السلالة</label>
+        <input asp-for="Breed" class="form-control" />
+    </div>
+    <div class="form-group mb-2">
+        <label>العمر</label>
+        <input asp-for="Age" class="form-control" />
+    </div>
+    <div class="form-group mb-2">
+        <label>الوصف</label>
+        <input asp-for="Description" class="form-control" value="قطة جميلة" />
+    </div>
+    <div class="form-group mb-2">
+        <label>رابط الصورة</label>
+        <input asp-for="ImagePath" class="form-control" value="default.jpg" />
+    </div>
+
+    <button type="submit" class="btn btn-success mt-3">حفظ القطة</button>
+</form>
